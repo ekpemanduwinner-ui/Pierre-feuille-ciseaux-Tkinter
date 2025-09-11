@@ -1,6 +1,7 @@
 import tkinter as tk
 import random
 
+
 choix = ("Pierre", "Feuille", "Ciseaux")
 
 def jouer(choix_joueur):
@@ -20,7 +21,7 @@ def jouer(choix_joueur):
 def lancer_jeu():
     premiere_fenetre = tk.Toplevel(app)
     premiere_fenetre.title("RCK : Jeu Pierre Feuille Ciseaux")
-    premiere_fenetre.geometry("700x600")
+    premiere_fenetre.geometry("1368x768")
     premiere_fenetre.config(bg="lightblue")
 
     score_joueur = tk.IntVar(value=0)
@@ -110,6 +111,8 @@ app.geometry("400x400")
 app.resizable(False, False)
 app.title("RCK : Jeu Pierre Feuille Ciseaux")
 app.configure(bg="lightblue")
+window_icon = tk.PhotoImage(file=r"C:\Users\NOOR & KARRISSY\Pictures\Saved Pictures\Jeu.png")
+app.iconphoto(True, window_icon)
 
 lbl_titre = tk.Label(app, text="BIENVENUE SUR RCK !", font=('Cambria',30))
 lbl_titre.pack()
